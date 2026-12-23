@@ -1,0 +1,56 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.env
+.env.*
+!.env.example
+logs/*
+!logs/.gitkeep
+data/raw/*
+data/bronze/*
+data/silver/*
+data/gold/*
+data/checkpoints/*
+data/quarantine/*
+!data/raw/.gitkeep
+!data/bronze/.gitkeep
+!data/silver/.gitkeep
+!data/gold/.gitkeep
+!data/checkpoints/.gitkeep
+!data/quarantine/.gitkeep
+*.db
+*.sqlite
+.DS_Store
+.idea/
+.vscode/
+
+# Generated CDC, Iceberg, incremental and streaming data
+data/cdc/*
+!data/cdc/.gitkeep
+
+data/iceberg/*
+!data/iceberg/.gitkeep
+
+data/incremental/*
+!data/incremental/.gitkeep
+
+data/stream/*
+!data/stream/.gitkeep
+
+# Python build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and application secrets
+*.log
+.streamlit/secrets.toml
+
+
+# Temporary backup files
+*.bak
